@@ -1,6 +1,8 @@
 # How many qubits does an iron–CO bond need?
 
-> **Status:** the last calculations with 28 qubits are not finished. Their places say "not finished", and the first figure stops at 24 qubits.
+![Graphical abstract: two spin states, four active spaces, four methods, and the two main results](results/graphical_abstract.png)
+
+> **Status:** the last calculations with 28 qubits are not finished. Their places say "not finished", and the gap plots stop at 24 qubits.
 
 **Question.** FeCO is the smallest model of CO on iron, the chemistry behind metal dusting corrosion. In experiment its triplet ground state lies 1135 ± 25 cm⁻¹ (0.14 eV) below the quintet [1]. How many qubits are needed to get this small gap right, and do simulated quantum algorithms solve the problem?
 
@@ -50,7 +52,7 @@ The active-space problems were also solved with two quantum algorithms on a simu
 
 *24 qubits, cc-pVTZ-DK.*
 
-Best errors in mHa, cc-pVTZ-DK:
+Best errors in mHa, cc-pVTZ-DK. SQD includes the runs with 1% bit flips. Selected CI used larger subspaces than SQD (the figure above compares them by size):
 
 | Method | 12 qubits | 20 qubits | 24 qubits | 28 qubits |
 |---|---|---|---|---|
@@ -91,6 +93,7 @@ conda env create -f environment.yml
 conda activate feco-qubits
 pytest                                                      # small checks, about one minute
 python src/make_figures.py                                  # both figures from results/
+python src/make_abstract.py                                 # graphical abstract from results/
 
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 RAYON_NUM_THREADS=1   # the scripts share the CPU cores themselves
 cd results                                                  # the scripts read and write here
@@ -110,7 +113,7 @@ The 12-qubit space takes about a minute on a laptop. The full calculations ran o
 | `src/feco_active_space.py` | active spaces, CASSCF and NEVPT2 |
 | `src/feco_orbitals.py` | lists the orbitals inside each active space |
 | `src/feco_quantum.py` | VQE, SQD and selected CI |
-| `src/make_figures.py` | both figures |
+| `src/make_figures.py`, `src/make_abstract.py` | the two figures and the graphical abstract |
 | `results/` | geometries, printed outputs, tables and figures |
 
 ## References
