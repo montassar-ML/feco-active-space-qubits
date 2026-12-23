@@ -1,0 +1,46 @@
+SQD, basis cc-pvtz-dk, 28 qubits. Errors are against the exact step 2 energy.
+  mult 5  errors in mHa:  ROHF 198.35  CCSD 30.96 (converged: True)  circuit alone 161.61  5 s
+  mult 3  errors in mHa:  ROHF 270.83  CCSD 27.30 (converged: True)  circuit alone 198.36  10 s
+  mult 5  circuit        batch  1000  different bitstrings     93  subspace      400  error   41.191 mHa  S2 6.047  2 s
+  mult 5  circuit        batch   300  different bitstrings     93  subspace      400  error   41.191 mHa  S2 6.047  3 s
+  mult 5  circuit        batch   100  different bitstrings     93  subspace      400  error   41.191 mHa  S2 6.047  3 s
+  mult 5  circuit        batch    30  different bitstrings     93  subspace      234  error   47.806 mHa  S2 6.055  3 s
+  mult 3  circuit        batch    30  different bitstrings    285  subspace      462  error   92.989 mHa  S2 2.081  3 s
+  mult 3  circuit        batch   300  different bitstrings    285  subspace     1716  error   51.058 mHa  S2 2.058  4 s
+  mult 3  circuit        batch  1000  different bitstrings    285  subspace     1716  error   51.058 mHa  S2 2.058  4 s
+  mult 3  circuit        batch   100  different bitstrings    285  subspace     1292  error   60.972 mHa  S2 2.067  6 s
+  mult 3  noisy circuit  batch    30  different bitstrings   2413  subspace      598  error  105.342 mHa  S2 2.084  4 s
+  mult 5  noisy circuit  batch    30  different bitstrings   1417  subspace      780  error   44.547 mHa  S2 6.043  4 s
+  mult 5  noisy circuit  batch   100  different bitstrings   1417  subspace     3444  error   20.243 mHa  S2 6.014  9 s
+  mult 3  noisy circuit  batch   100  different bitstrings   2413  subspace     3960  error   51.713 mHa  S2 2.042  9 s
+  mult 5  noisy circuit  batch   300  different bitstrings   1417  subspace     5400  error   18.128 mHa  S2 6.012  14 s
+  mult 5  noisy circuit  batch  1000  different bitstrings   1417  subspace     5400  error   18.128 mHa  S2 6.012  14 s
+  mult 3  noisy circuit  batch   300  different bitstrings   2413  subspace    11040  error   34.136 mHa  S2 2.028  19 s
+  mult 5  random         batch    30  different bitstrings  96118  subspace     2128  error  247.286 mHa  S2 6.004  17 s
+  mult 3  random         batch    30  different bitstrings  98414  subspace     1584  error  372.761 mHa  S2 3.007  18 s
+  mult 3  noisy circuit  batch  1000  different bitstrings   2413  subspace    16800  error   30.935 mHa  S2 2.025  27 s
+  mult 5  random         batch   100  different bitstrings  96118  subspace    16800  error  129.918 mHa  S2 6.063  36 s
+  mult 3  random         batch   100  different bitstrings  98414  subspace    27510  error  303.271 mHa  S2 2.184  89 s
+  mult 3  selected CI    cutoff 0.03  subspace      144  error  143.148 mHa  S2 2.132  0 s
+  mult 5  selected CI    cutoff 0.03  subspace      121  error   78.894 mHa  S2 6.068  0 s
+  mult 5  selected CI    cutoff 0.01  subspace     1015  error   28.300 mHa  S2 6.041  0 s
+  mult 3  selected CI    cutoff 0.01  subspace     2750  error   60.527 mHa  S2 2.058  1 s
+  mult 5  selected CI    cutoff 0.003  subspace     8925  error    5.424 mHa  S2 6.004  2 s
+  mult 3  selected CI    cutoff 0.003  subspace    27030  error   17.776 mHa  S2 2.022  4 s
+  mult 5  selected CI    cutoff 0.001  subspace    58779  error    1.026 mHa  S2 6.001  4 s
+  mult 3  selected CI    cutoff 0.001  subspace   248283  error    3.036 mHa  S2 2.003  21 s
+Gap, quintet minus triplet, in cm-1. Exact in this space: -2391
+  kind circuit  batch 30  gap -12307
+  kind circuit  batch 100  gap -6732
+  kind circuit  batch 300  gap -4556
+  kind circuit  batch 1000  gap -4556
+  kind noisy circuit  batch 30  gap -15734
+  kind noisy circuit  batch 100  gap -9298
+  kind noisy circuit  batch 300  gap -5904
+  kind noisy circuit  batch 1000  gap -5202
+  kind random  batch 30  gap -29929
+  kind random  batch 100  gap -40438
+  kind selected CI  batch 0.03  gap -16493
+  kind selected CI  batch 0.01  gap -9464
+  kind selected CI  batch 0.003  gap -5102
+  kind selected CI  batch 0.001  gap -2832

@@ -57,7 +57,7 @@ def gap_against_qubits():
     return fig
 
 
-def quantum_errors(basis="tz", qubits=24):
+def quantum_errors(basis="tz", qubits=28):
     data = pd.read_csv(RESULTS / f"quantum_sqd_cc-pv{basis}-dk_{qubits}q.csv")
     data["error"] = (data.e - data.exact) * 1e3
     styles = {"random": (GREY, "x", ":", "random bitstrings"),
