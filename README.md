@@ -1,6 +1,6 @@
 # How many qubits does an iron–CO bond need?
 
-![Graphical abstract: two spin states, four active spaces, four methods, and the two main results](results/graphical_abstract.png)
+![Workflow in five steps: geometry, active space, exact solution, quantum methods, comparison](results/workflow.png)
 
 > **Status:** the last calculations with 28 qubits are not finished. Their places say "not finished", and the gap plots stop at 24 qubits.
 
@@ -93,7 +93,7 @@ conda env create -f environment.yml
 conda activate feco-qubits
 pytest                                                      # small checks, about one minute
 python src/make_figures.py                                  # both figures from results/
-python src/make_abstract.py                                 # graphical abstract from results/
+python src/make_workflow.py                                 # workflow picture
 
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 RAYON_NUM_THREADS=1   # the scripts share the CPU cores themselves
 cd results                                                  # the scripts read and write here
@@ -113,7 +113,7 @@ The 12-qubit space takes about a minute on a laptop. The full calculations ran o
 | `src/feco_active_space.py` | active spaces, CASSCF and NEVPT2 |
 | `src/feco_orbitals.py` | lists the orbitals inside each active space |
 | `src/feco_quantum.py` | VQE, SQD and selected CI |
-| `src/make_figures.py`, `src/make_abstract.py` | the two figures and the graphical abstract |
+| `src/make_figures.py`, `src/make_workflow.py` | the two figures and the workflow picture |
 | `results/` | geometries, printed outputs, tables and figures |
 
 ## References
