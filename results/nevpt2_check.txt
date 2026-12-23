@@ -1,0 +1,2 @@
+nohup: ignoring input
+  28 qubits  mult 3  NEVPT2 E = -1384.799327 Ha  843 s

@@ -1,0 +1,27 @@
+Basis cc-pvdz-dk. Hartree-Fock solutions (ideal S2: 2 for the triplet, 6 for the quintet)
+  mult 3  flip 0 0 E = -1384.064161 Ha  S2 = 3.748  stable: True
+  mult 3  flip 1 0 E = -1384.064161 Ha  S2 = 3.748  stable: True
+  mult 3  flip 0 1 E = -1384.064161 Ha  S2 = 3.748  stable: True
+  mult 3  flip 3 2 E = -1384.064161 Ha  S2 = 3.748  stable: True
+  mult 3  flip 3 0 E = -1384.064161 Ha  S2 = 3.748  stable: True
+  mult 3  flip 1 2 E = -1384.064161 Ha  S2 = 3.748  stable: True
+  mult 3  flip 3 1 E = -1384.064161 Ha  S2 = 3.748  stable: True
+  mult 3  flip 2 2 E = -1384.064161 Ha  S2 = 3.748  stable: True
+  mult 3  flip 2 0 E = -1384.064161 Ha  S2 = 3.748  stable: True
+  mult 3  flip 1 1 E = -1384.064161 Ha  S2 = 3.748  stable: True
+  mult 3  flip 2 1 E = -1384.064161 Ha  S2 = 3.748  stable: True
+  mult 3  flip 0 2 E = -1384.064161 Ha  S2 = 3.748  stable: True
+  mult 3  sap      E = -1384.010296 Ha  S2 = 3.548  stable: True
+  mult 3  minao    E = -1384.010296 Ha  S2 = 3.548  stable: True
+  mult 3  huckel   E = -1383.986295 Ha  S2 = 3.583  stable: True
+  mult 3  atom     E = -1383.958924 Ha  S2 = 2.808  stable: True
+  mult 5  minao    E = -1384.107499 Ha  S2 = 6.876  stable: True
+  mult 5  atom     E = -1384.107499 Ha  S2 = 6.876  stable: True
+  mult 5  huckel   E = -1384.107498 Ha  S2 = 6.876  stable: True
+  mult 5  sap      E = -1384.107498 Ha  S2 = 6.876  stable: True
+  mult 3  CCSD = -1384.783442  CCSD(T) = -1384.820076 Ha  converged: True
+  mult 5  CCSD = -1384.790412  CCSD(T) = -1384.821586 Ha  converged: True
+Hartree-Fock  gap, quintet minus triplet:    -9512 cm-1
+CCSD          gap, quintet minus triplet:    -1530 cm-1
+CCSD(T)       gap, quintet minus triplet:     -331 cm-1
+Experiment: 1135 +/- 25 cm-1

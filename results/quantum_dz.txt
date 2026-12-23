@@ -1,0 +1,127 @@
+VQE, basis cc-pvdz-dk, 12 qubits. Errors are against the exact step 2 energy.
+  mult 5  errors in mHa:  ROHF 5.17  0 s
+  mult 3  errors in mHa:  ROHF 89.07  1 s
+  mult 5  layers 1  seed 0  angles 222  states 15  VQE error   0.000 mHa  S2 6.000  5 s
+  mult 5  layers 1  seed 1  angles 222  states 15  VQE error   0.000 mHa  S2 6.000  6 s
+  mult 5  layers 1  seed 2  angles 222  states 15  VQE error   0.000 mHa  S2 6.000  6 s
+  mult 5  layers 2  seed 0  angles 372  states 15  VQE error   0.000 mHa  S2 6.000  10 s
+  mult 5  layers 2  seed 2  angles 372  states 15  VQE error   0.000 mHa  S2 6.000  12 s
+  mult 5  layers 2  seed 1  angles 372  states 15  VQE error   0.000 mHa  S2 6.000  12 s
+  mult 3  layers 1  seed 1  angles 222  states 120  VQE error   0.570 mHa  S2 2.001  45 s
+  mult 3  layers 1  seed 2  angles 222  states 120  VQE error   0.677 mHa  S2 2.001  54 s
+  mult 3  layers 1  seed 0  angles 222  states 120  VQE error   0.671 mHa  S2 2.001  79 s
+  mult 3  layers 2  seed 2  angles 372  states 120  VQE error   0.001 mHa  S2 2.000  106 s
+  mult 3  layers 2  seed 0  angles 372  states 120  VQE error   0.003 mHa  S2 2.000  138 s
+  mult 3  layers 2  seed 1  angles 372  states 120  VQE error   0.001 mHa  S2 2.000  197 s
+Gap, quintet minus triplet, in cm-1. Exact in this space: -7765
+  layers 1  seed 0  gap -7913
+  layers 1  seed 1  gap -7890
+  layers 1  seed 2  gap -7914
+  layers 2  seed 0  gap -7766
+  layers 2  seed 1  gap -7765
+  layers 2  seed 2  gap -7765
+SQD, basis cc-pvdz-dk, 20 qubits. Errors are against the exact step 2 energy.
+  mult 3  errors in mHa:  ROHF 214.28  CCSD 24.39 (converged: True)  circuit alone 139.83  1 s
+  mult 5  errors in mHa:  ROHF 152.07  CCSD 31.88 (converged: True)  circuit alone 119.12  1 s
+  mult 5  circuit        batch   300  different bitstrings     64  subspace      143  error   17.037 mHa  S2 6.043  1 s
+  mult 5  circuit        batch  1000  different bitstrings     64  subspace      143  error   17.037 mHa  S2 6.043  1 s
+  mult 5  circuit        batch   100  different bitstrings     64  subspace      143  error   17.037 mHa  S2 6.043  1 s
+  mult 3  circuit        batch  1000  different bitstrings    128  subspace      504  error   19.255 mHa  S2 2.041  1 s
+  mult 3  circuit        batch   300  different bitstrings    128  subspace      504  error   19.255 mHa  S2 2.041  1 s
+  mult 5  circuit        batch    30  different bitstrings     64  subspace      120  error   19.088 mHa  S2 6.053  2 s
+  mult 3  circuit        batch    30  different bitstrings    128  subspace      270  error   28.138 mHa  S2 2.059  2 s
+  mult 3  circuit        batch   100  different bitstrings    128  subspace      504  error   19.255 mHa  S2 2.041  2 s
+  mult 5  noisy circuit  batch    30  different bitstrings    768  subspace      400  error   14.852 mHa  S2 6.023  2 s
+  mult 3  noisy circuit  batch    30  different bitstrings   1154  subspace      441  error   33.226 mHa  S2 2.054  2 s
+  mult 5  noisy circuit  batch   100  different bitstrings    768  subspace      903  error    9.622 mHa  S2 6.012  2 s
+  mult 3  noisy circuit  batch   100  different bitstrings   1154  subspace     2009  error   11.157 mHa  S2 2.019  3 s
+  mult 5  noisy circuit  batch   300  different bitstrings    768  subspace     1127  error    9.104 mHa  S2 6.010  2 s
+  mult 5  noisy circuit  batch  1000  different bitstrings    768  subspace     1127  error    9.104 mHa  S2 6.010  2 s
+  mult 3  noisy circuit  batch   300  different bitstrings   1154  subspace     3900  error    7.225 mHa  S2 2.010  3 s
+  mult 3  noisy circuit  batch  1000  different bitstrings   1154  subspace     3900  error    7.225 mHa  S2 2.010  3 s
+  mult 5  random         batch    30  different bitstrings   9450  subspace     3024  error   58.915 mHa  S2 6.034  3 s
+  mult 5  random         batch   100  different bitstrings   9450  subspace     7650  error    0.219 mHa  S2 6.000  4 s
+  mult 3  random         batch    30  different bitstrings  29148  subspace     6975  error  135.153 mHa  S2 2.079  6 s
+  mult 3  random         batch   100  different bitstrings  29148  subspace    24592  error   26.498 mHa  S2 2.027  8 s
+  mult 5  selected CI    cutoff 0.03  subspace       36  error   35.575 mHa  S2 6.041  0 s
+  mult 3  selected CI    cutoff 0.03  subspace       49  error   90.406 mHa  S2 2.139  0 s
+  mult 5  selected CI    cutoff 0.01  subspace      112  error   27.155 mHa  S2 6.059  0 s
+  mult 3  selected CI    cutoff 0.01  subspace      340  error   34.630 mHa  S2 2.058  0 s
+  mult 5  selected CI    cutoff 0.001  subspace     2480  error    0.563 mHa  S2 6.001  0 s
+  mult 5  selected CI    cutoff 0.003  subspace     1276  error    1.560 mHa  S2 6.002  0 s
+  mult 3  selected CI    cutoff 0.003  subspace     3551  error    7.083 mHa  S2 2.012  0 s
+  mult 3  selected CI    cutoff 0.001  subspace    13386  error    0.467 mHa  S2 2.001  0 s
+Gap, quintet minus triplet, in cm-1. Exact in this space: -4043
+  kind circuit  batch 30  gap -6029
+  kind circuit  batch 100  gap -4530
+  kind circuit  batch 300  gap -4530
+  kind circuit  batch 1000  gap -4530
+  kind noisy circuit  batch 30  gap -8076
+  kind noisy circuit  batch 100  gap -4380
+  kind noisy circuit  batch 300  gap -3631
+  kind noisy circuit  batch 1000  gap -3631
+  kind random  batch 30  gap -20775
+  kind random  batch 100  gap -9811
+  kind selected CI  batch 0.03  gap -16077
+  kind selected CI  batch 0.01  gap -5684
+  kind selected CI  batch 0.003  gap -5255
+  kind selected CI  batch 0.001  gap -4022
+SQD, basis cc-pvdz-dk, 24 qubits. Errors are against the exact step 2 energy.
+  mult 3  errors in mHa:  ROHF 226.15  CCSD 26.39 (converged: True)  circuit alone 152.66  2 s
+  mult 5  errors in mHa:  ROHF 157.38  CCSD 30.94 (converged: True)  circuit alone 124.11  2 s
+  mult 5  circuit        batch  1000  different bitstrings    100  subspace      442  error   20.844 mHa  S2 6.027  2 s
+  mult 5  circuit        batch   300  different bitstrings    100  subspace      442  error   20.844 mHa  S2 6.027  2 s
+  mult 5  circuit        batch   100  different bitstrings    100  subspace      442  error   20.844 mHa  S2 6.027  2 s
+  mult 3  circuit        batch  1000  different bitstrings    193  subspace     1050  error   29.347 mHa  S2 2.053  2 s
+  mult 3  circuit        batch   300  different bitstrings    193  subspace     1050  error   29.347 mHa  S2 2.053  2 s
+  mult 3  circuit        batch    30  different bitstrings    193  subspace      323  error   46.663 mHa  S2 2.080  2 s
+  mult 5  circuit        batch    30  different bitstrings    100  subspace      250  error   25.317 mHa  S2 6.053  2 s
+  mult 3  circuit        batch   100  different bitstrings    193  subspace      837  error   30.450 mHa  S2 2.054  3 s
+  mult 3  noisy circuit  batch    30  different bitstrings   1756  subspace      588  error   50.983 mHa  S2 2.074  3 s
+  mult 5  noisy circuit  batch    30  different bitstrings   1178  subspace      468  error   22.884 mHa  S2 6.029  3 s
+  mult 3  noisy circuit  batch   100  different bitstrings   1756  subspace     2640  error   24.949 mHa  S2 2.034  5 s
+  mult 5  noisy circuit  batch   100  different bitstrings   1178  subspace     1998  error   11.727 mHa  S2 6.014  5 s
+  mult 5  noisy circuit  batch   300  different bitstrings   1178  subspace     2581  error   10.846 mHa  S2 6.012  6 s
+  mult 5  noisy circuit  batch  1000  different bitstrings   1178  subspace     2581  error   10.846 mHa  S2 6.012  6 s
+  mult 3  noisy circuit  batch   300  different bitstrings   1756  subspace     6666  error   12.742 mHa  S2 2.017  7 s
+  mult 3  noisy circuit  batch  1000  different bitstrings   1756  subspace     8214  error   12.303 mHa  S2 2.016  8 s
+  mult 5  random         batch    30  different bitstrings  49190  subspace     3528  error  156.564 mHa  S2 6.041  11 s
+  mult 3  random         batch    30  different bitstrings  76050  subspace     2184  error  237.694 mHa  S2 2.061  17 s
+  mult 5  random         batch   100  different bitstrings  49190  subspace    12408  error   71.771 mHa  S2 6.016  17 s
+  mult 3  random         batch   100  different bitstrings  76050  subspace    41678  error  123.131 mHa  S2 2.099  27 s
+  mult 5  selected CI    cutoff 0.03  subspace       36  error   45.411 mHa  S2 6.039  0 s
+  mult 3  selected CI    cutoff 0.03  subspace       64  error  104.013 mHa  S2 2.143  0 s
+  mult 5  selected CI    cutoff 0.01  subspace      228  error   30.419 mHa  S2 6.055  0 s
+  mult 3  selected CI    cutoff 0.01  subspace      870  error   40.724 mHa  S2 2.064  0 s
+  mult 5  selected CI    cutoff 0.003  subspace     2220  error    3.230 mHa  S2 6.003  0 s
+  mult 5  selected CI    cutoff 0.001  subspace     7308  error    0.932 mHa  S2 6.002  0 s
+  mult 3  selected CI    cutoff 0.003  subspace     6512  error   11.557 mHa  S2 2.017  1 s
+  mult 3  selected CI    cutoff 0.001  subspace    40560  error    1.430 mHa  S2 2.002  1 s
+Gap, quintet minus triplet, in cm-1. Exact in this space: -2898
+  kind circuit  batch 30  gap -7583
+  kind circuit  batch 100  gap -5006
+  kind circuit  batch 300  gap -4764
+  kind circuit  batch 1000  gap -4764
+  kind noisy circuit  batch 30  gap -9065
+  kind noisy circuit  batch 100  gap -5800
+  kind noisy circuit  batch 300  gap -3314
+  kind noisy circuit  batch 1000  gap -3217
+  kind random  batch 30  gap -20704
+  kind random  batch 100  gap -14170
+  kind selected CI  batch 0.03  gap -15759
+  kind selected CI  batch 0.01  gap -5159
+  kind selected CI  batch 0.003  gap -4725
+  kind selected CI  batch 0.001  gap -3007
+VQE, basis cc-pvdz-dk, 20 qubits. Errors are against the exact step 2 energy.
+  mult 3  errors in mHa:  ROHF 214.28  1 s
+  mult 5  errors in mHa:  ROHF 152.07  1 s
+  mult 5  layers 1  seed 1  angles 610  states 9450  VQE error  10.811 mHa  S2 6.030  1363 s
+  mult 5  layers 1  seed 0  angles 610  states 9450  VQE error  13.824 mHa  S2 6.024  1366 s
+  mult 5  layers 1  seed 2  angles 610  states 9450  VQE error  13.042 mHa  S2 6.023  1398 s
+  mult 3  layers 1  seed 2  angles 610  states 30240  VQE error  21.895 mHa  S2 2.018  3180 s
+  mult 3  layers 1  seed 0  angles 610  states 30240  VQE error  23.660 mHa  S2 2.021  3209 s
+  mult 3  layers 1  seed 1  angles 610  states 30240  VQE error  21.620 mHa  S2 2.020  3240 s
+Gap, quintet minus triplet, in cm-1. Exact in this space: -4043
+  layers 1  seed 0  gap -6202
+  layers 1  seed 1  gap -6415
+  layers 1  seed 2  gap -5986

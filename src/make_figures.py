@@ -41,8 +41,8 @@ def gap_against_qubits():
             ax.plot(data.index, data, color=colour, marker=marker, ms=6, lw=1.6,
                     ls="--" if basis == "dz" else "-", mfc="white" if basis == "dz" else colour,
                     label=f"{label}, {name}")
-        if method == "CASSCF":
-            core = gaps("dz")[1] + gaps("tz")[1]
+        core = gaps("dz")[1] + gaps("tz")[1]
+        if method == "CASSCF" and core:
             ax.plot([q for q, _ in core], [gap for _, gap in core], ls="", marker="x", ms=7, mew=1.6,
                     color=GREY, label="with NEVPT2, core orbital in the space")
     ax.annotate("experiment", (12, EXPERIMENT), xytext=(0, 5), textcoords="offset points")

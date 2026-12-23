@@ -1,0 +1,4 @@
+multiplicity 3: E = -145.112720 Ha  Fe-C 1.690 A  C-O 1.192 A  S2 2.072108 (ideal 2.000000)  optimised: True
+multiplicity 5: E = -145.101378 Ha  Fe-C 1.855 A  C-O 1.174 A  S2 6.136567 (ideal 6.000000)  optimised: True
+PBE gap, quintet minus triplet: 2489 cm-1 = 0.309 eV
+Experiment: 1135 +/- 25 cm-1 (doi:10.1063/1.464580). A positive gap means that the triplet is lower.

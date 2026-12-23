@@ -1,0 +1,50 @@
+Basis cc-pvtz-dk. Ideal S2: 2 for the triplet, 6 for the quintet
+12 qubits = 8 electrons in 6 orbitals
+  12 qubits  mult 5  start 5  E = -1384.0881821 Ha  S2 = 6.000  converged: True  12 s
+  12 qubits  mult 3  start 5  E = -1384.0528011 Ha  S2 = 2.000  converged: True  12 s
+  12 qubits  mult 5  start 3  E = -1384.0510806 Ha  S2 = 6.000  converged: True  17 s
+  12 qubits  mult 3  start 3  E = -1384.0528011 Ha  S2 = 2.000  converged: True  40 s
+  mult 3  lowest E = -1384.052801 Ha  converged: True  size 120  orbital occupations 1.97 1.97 1.43 1.03 1.03 0.57
+  mult 5  lowest E = -1384.088182 Ha  converged: True  size 15  orbital occupations 1.95 1.95 1.05 1.05 1.00 1.00
+  12 qubits  CASSCF gap -7765 cm-1
+  12 qubits  mult 5  NEVPT2 E = -1385.138754 Ha  2 s
+  12 qubits  mult 3  NEVPT2 E = -1385.138623 Ha  2 s
+20 qubits = 12 electrons in 10 orbitals
+  20 qubits  mult 5  start 5  E = -1384.2051281 Ha  S2 = 6.000  converged: True  15 s
+  20 qubits  mult 3  start 3  E = -1384.1865918 Ha  S2 = 2.000  converged: True  22 s
+  20 qubits  mult 3  start 5  E = -1384.1865918 Ha  S2 = 2.000  converged: True  23 s
+  20 qubits  mult 5  start 3  E = -1384.1746044 Ha  S2 = 6.000  converged: True  28 s
+  mult 3  lowest E = -1384.186592 Ha  converged: True  size 30,240  orbital occupations 1.97 1.97 1.86 1.86 1.83 1.01 1.01 0.17 0.16 0.16
+  mult 5  lowest E = -1384.205128 Ha  converged: True  size 9,450  orbital occupations 1.97 1.97 1.81 1.81 1.00 1.00 1.00 1.00 0.22 0.22
+  20 qubits  CASSCF gap -4068 cm-1
+  20 qubits  mult 5  NEVPT2 E = -1385.140541 Ha  5 s
+  20 qubits  mult 3  NEVPT2 E = -1385.151182 Ha  5 s
+24 qubits = 16 electrons in 12 orbitals
+  24 qubits  mult 3  start 5  E = -1384.1999172 Ha  S2 = 2.000  converged: True  72 s
+  24 qubits  mult 3  start 3  E = -1384.1999172 Ha  S2 = 2.000  converged: True  73 s
+  24 qubits  mult 5  start 5  E = -1384.2132840 Ha  S2 = 6.000  converged: True  75 s
+  24 qubits  mult 5  start 3  E = -1384.2132794 Ha  S2 = 6.000  converged: False  170 s
+  mult 3  lowest E = -1384.199917 Ha  converged: True  size 174,240  orbital occupations 2.00 1.98 1.97 1.97 1.86 1.86 1.79 1.01 1.01 0.23 0.16 0.16
+  mult 5  lowest E = -1384.213284 Ha  converged: True  size 60,984  orbital occupations 2.00 1.99 1.97 1.97 1.82 1.82 1.01 1.01 1.00 1.00 0.21 0.21
+  24 qubits  CASSCF gap -2934 cm-1
+  24 qubits  mult 5  NEVPT2 E = -1385.126834 Ha  17 s
+  24 qubits  mult 3  NEVPT2 E = -1385.137702 Ha  26 s
+Gap, quintet minus triplet, in cm-1
+  12 qubits   CASSCF  -7765  NEVPT2    -29
+  20 qubits   CASSCF  -4068  NEVPT2   2335
+  24 qubits   CASSCF  -2934  NEVPT2   2385
+  Experiment 1135 +/- 25
+Basis cc-pvtz-dk. Ideal S2: 2 for the triplet, 6 for the quintet
+28 qubits = 18 electrons in 14 orbitals
+  28 qubits  mult 5  start 3  E = -1384.2308353 Ha  S2 = 6.000  converged: True  311 s
+  28 qubits  mult 5  start 5  E = -1384.2541540 Ha  S2 = 6.000  converged: True  360 s
+  28 qubits  mult 3  start 5  E = -1384.2434497 Ha  S2 = 2.000  converged: True  558 s
+  28 qubits  mult 3  start 3  E = -1384.2432608 Ha  S2 = 2.000  converged: True  561 s
+  mult 3  lowest E = -1384.243450 Ha  converged: True  size 3,006,003  orbital occupations 2.00 1.98 1.97 1.97 1.97 1.87 1.87 1.80 1.01 1.01 0.21 0.16 0.16 0.02
+  mult 5  lowest E = -1384.254154 Ha  converged: True  size 1,249,248  orbital occupations 2.00 1.99 1.98 1.97 1.97 1.83 1.83 1.01 1.01 1.00 1.00 0.20 0.20 0.02
+  28 qubits  CASSCF gap -2349 cm-1
+  28 qubits  mult 5  NEVPT2 E = -1385.118589 Ha  309 s
+  28 qubits  mult 3  NEVPT2 E = -1385.116845 Ha  621 s
+Gap, quintet minus triplet, in cm-1
+  28 qubits   CASSCF  -2349  NEVPT2   -383
+  Experiment 1135 +/- 25
