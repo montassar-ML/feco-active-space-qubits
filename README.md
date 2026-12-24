@@ -77,15 +77,6 @@ Best errors in mHa, cc-pVTZ-DK. SQD includes the runs with 1% bit flips. Selecte
 5. **SQD.** A UCJ circuit with two layers and angles from CCSD, 100,000 samples, and qiskit-addon-sqd. It is repeated with 1% random bit flips, and with random bitstrings as a control.
 6. **Selected CI.** The classical control from PySCF, with four cutoffs.
 
-## Limits
-
-- No real quantum hardware was used. The bit flips are a simple model of noise, not a model of a device. The circuits connect all pairs of orbitals, so on a real device they would be deep.
-- The experimental gap is compared with electronic energies. Zero-point vibration is not included.
-- The CCSD(T) reference starts from a Hartree–Fock triplet with strong spin mixing (S² = 3.75 instead of 2), so it is not a reliable answer for this molecule.
-- When the calculations are repeated, the NEVPT2 gaps in the table change by up to 4 cm⁻¹.
-- The 20-qubit VQE runs probably stopped at the limit of 100 steps. More steps could lower the error.
-- FeCO is a molecule of three atoms. It says nothing directly about CO on an iron surface.
-
 ## Run it
 
 ```bash
